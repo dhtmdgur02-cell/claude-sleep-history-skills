@@ -1,0 +1,27 @@
+# 비밀·키
+.env
+.env.*
+
+# 산출물(용량이 큼)
+output/
+.build/
+*.mp4
+*.mp3
+*.wav
+*.m4a
+!assets/bgm/README.md
+
+# Remotion
+video/node_modules/
+video/.remotion/
+video/out/
+video/public/images/
+video/public/runs/
+
+# 파이썬
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,754 @@
+{
+  "version": 3,
+  "_template": true,
+  "_note": "구조 예시입니다. 길이·편수·컷 수 게이트를 건너뛰도록 압축한 약 9분 예시이며, 실제 정규편은 본문 챕터 6~10개·20분 기준 50~70컷으로 채웁니다. 연도·수치는 형식을 보여주기 위한 예시값이므로 실제 제작에서는 sources의 자료를 직접 확인하세요. 문단 1개 = 오디오 1개, 컷 1개 = 배경 삽화 1장(15~25초)입니다. cuts[].image_prompt는 필수(영문 장면 1문장)이고, cuts[].screen은 그 컷에서만 카드를 바꿀 때 씁니다. cold_open.hook_question은 인트로 25초 안에 나와야 하는 질문입니다.",
+  "slug": "joseon-500-nights",
+  "title": "조선 오백 년, 네 번의 아침",
+  "target_runtime_sec": 3000,
+  "frame": "korean-history",
+  "thesis": "역사는 이름의 목록이 아니라 아침을 맞이한 사람들의 시간이다",
+  "cold_open": {
+    "hook_question": "대체 왜 그랬을까요",
+    "first_scene": "1444년 봄, 시력을 잃어가며 청주 산골로 향한 왕의 가마",
+    "ends_by_sec": 25
+  },
+  "youtube": {
+    "title": "신하들을 가두면서까지 지킨 28자｜훈민정음 창제 비사 (밤에 듣는 역사)",
+    "title_alternatives": [
+      "눈이 멀어가던 왕이 숨긴 스물여덟 글자｜훈민정음 비사 (밤에 듣는 역사)",
+      "조선 오백 년, 왕들이 숨긴 네 장면｜건국부터 화성까지 (밤에 듣는 역사)"
+    ],
+    "thumb": {
+      "line1": "신하들을 가둔 왕",
+      "line2": "눈이 멀어가면서도",
+      "prompt": "Cinematic 16:9 close-up of a Joseon king in dark robes at night, half of his face lit by a single candle, tired eyes, a guard's shadow behind a paper door, strong chiaroscuro, deep shadows, muted gold and ink palette, no text"
+    },
+    "tags": [
+      "조선",
+      "한국사",
+      "훈민정음",
+      "세종",
+      "정조",
+      "수원화성",
+      "역사다큐",
+      "자면서듣는역사",
+      "잠들기전",
+      "수면낭독"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "ch00",
+      "role": "intro",
+      "title": "숨겨야 했던 스물여덟 글자",
+      "arc": {
+        "crisis": "눈이 멀어가던 왕이 청주 산골로 향한다",
+        "evidence": "세종의 행차와 훈민정음 창제·반포 기록",
+        "turn": "질문 하나를 던지고 곧바로 1장으로 들어간다",
+        "hook": ""
+      },
+      "paragraphs": [
+        {
+          "id": "ch00_p01",
+          "screen": {
+            "type": "closing_reflection",
+            "quote": "스물여덟 글자",
+            "sub": "1444년 봄, 청주로 향한 가마"
+          },
+          "display_text": "1444년 봄, 조선의 왕은 시력을 잃어가며 가마를 타고 청주 산골로 향했습니다. 신하들을 의금부에 가두고서라도 끝내 숨겨야 했던 스물여덟 글자 때문이었습니다. 대체 왜 그랬을까요?",
+          "tts_text": "천사백사십사 년 봄, 조선의 왕은 시력을 잃어가며 가마를 타고 청주 산골로 향했습니다. 신하들을 의금부에 가두고서라도 끝내 숨겨야 했던 스물여덟 글자 때문이었습니다. 대체 왜 그랬을까요?",
+          "pause_sec": 1.2,
+          "cuts": [
+            {
+              "id": "ch00_p01c1",
+              "image_prompt": "A lone royal sedan chair carried along a narrow mountain path at dusk, a frail king's silhouette behind the curtain, pines in cold mist, distant temple roofs",
+              "screen": {
+                "type": "closing_reflection",
+                "quote": "스물여덟 글자",
+                "sub": "1444년 봄, 청주로 향한 가마"
+              },
+              "caption": "1444년 봄, 청주로 향한 가마",
+              "motion": "panRight"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch01",
+      "role": "chapter",
+      "title": "새 나라의 첫아침",
+      "arc": {
+        "crisis": "사 년 전 군대를 돌린 장수가 왕이 된다",
+        "evidence": "1392년 개경, 1394년 한양 천도, 1395년 경복궁",
+        "turn": "새 나라는 생각보다 소박하게 시작됐다",
+        "hook": "그로부터 오십 년 뒤, 궁궐 한 칸의 등불이 밤새 꺼지지 않는다"
+      },
+      "paragraphs": [
+        {
+          "id": "ch01_p01",
+          "screen": {
+            "type": "narration"
+          },
+          "display_text": "1392년 여름, 개경의 궁궐 문이 다른 이름으로 열렸습니다. 사 년 전 위화도에서 군대를 돌린 이성계가 새 나라를 세웠습니다. 나라의 이름은 조선이었습니다. 같은 자리에 아침 햇빛이 내려앉았는데, 그 빛을 받는 사람의 이름만 바뀌었습니다. 새 나라를 세운 사람은 쉰일곱 살의 장수였습니다. 이성계는 전장에서 보낸 세월이 더 길었습니다. 그래서였을까요. 그는 궁궐에 오래 머물지 않았습니다.",
+          "tts_text": "천삼백구십이 년 여름, 개경의 궁궐 문이 다른 이름으로 열렸습니다. 사 년 전 위화도에서 군대를 돌린 이성계가 새 나라를 세웠습니다. 나라의 이름은 조선이었습니다. 같은 자리에 아침 햇빛이 내려앉았는데, 그 빛을 받는 사람의 이름만 바뀌었습니다. 새 나라를 세운 사람은 쉰일곱 살의 장수였습니다. 이성계는 전장에서 보낸 세월이 더 길었습니다. 그래서였을까요. 그는 궁궐에 오래 머물지 않았습니다.",
+          "pause_sec": 1.4,
+          "cuts": [
+            {
+              "id": "ch01_p01c1",
+              "image_prompt": "An old palace gate in Kaesong opening at sunrise, worn wooden doors, dust in low golden light, empty stone courtyard",
+              "screen": {
+                "type": "narration"
+              },
+              "caption": "1392년 여름, 개경",
+              "motion": "zoomIn"
+            },
+            {
+              "id": "ch01_p01c2",
+              "image_prompt": "An elderly general in plain robes standing on a palace veranda before dawn, scarred hands, mist over distant mountains",
+              "screen": {
+                "type": "narration"
+              },
+              "motion": "closeup"
+            }
+          ]
+        },
+        {
+          "id": "ch01_p02",
+          "screen": {
+            "type": "narration"
+          },
+          "display_text": "도읍을 옮기는 일에 마음을 썼습니다. 이 년 뒤에는 한양으로 수도를 옮겼고, 이듬해에는 경복궁이 들어섰습니다. 새 나라의 첫아침은 생각보다 소박했습니다. 수도를 옮긴다는 것은 지도를 다시 그리는 일이었습니다. 한양은 사방이 산으로 둘러싸여 있었습니다. 북쪽에 북악, 동쪽에 낙산, 남쪽에 남산, 서쪽에 인왕이 자리했습니다.",
+          "tts_text": "도읍을 옮기는 일에 마음을 썼습니다. 이 년 뒤에는 한양으로 수도를 옮겼고, 이듬해에는 경복궁이 들어섰습니다. 새 나라의 첫아침은 생각보다 소박했습니다. 수도를 옮긴다는 것은 지도를 다시 그리는 일이었습니다. 한양은 사방이 산으로 둘러싸여 있었습니다. 북쪽에 북악, 동쪽에 낙산, 남쪽에 남산, 서쪽에 인왕이 자리했습니다.",
+          "pause_sec": 1.4,
+          "cuts": [
+            {
+              "id": "ch01_p02c1",
+              "image_prompt": "A new capital city at first light seen from a hill, thatched roofs and earthen walls, a river bend, thin morning fog",
+              "screen": {
+                "type": "narration"
+              },
+              "motion": "panLeft"
+            },
+            {
+              "id": "ch01_p02c2",
+              "image_prompt": "A walled city plan drawn on old paper, four mountains around it, ink lines and a brush, low candle light",
+              "screen": {
+                "type": "history_timeline",
+                "title": "새 나라의 세 해",
+                "nodes": [
+                  {
+                    "when": "1392",
+                    "label": "조선 건국"
+                  },
+                  {
+                    "when": "1394",
+                    "label": "한양 천도"
+                  },
+                  {
+                    "when": "1395",
+                    "label": "경복궁"
+                  }
+                ],
+                "source": "한국민족문화대백과사전"
+              },
+              "motion": "zoomOut"
+            }
+          ]
+        },
+        {
+          "id": "ch01_p03",
+          "screen": {
+            "type": "narration"
+          },
+          "display_text": "그 가운데로 물이 흘렀습니다. 사람들은 이 물을 청계천이라 불렀습니다. 산과 물 사이에 성곽을 두르고, 그 안에 종묘와 사직을 세웠습니다. 나라의 중심이 그렇게 자리를 잡았습니다. 성벽을 쌓은 손은 누구였을까요. 기록에는 그 이름이 거의 남아 있지 않습니다. 다만 돌 하나하나가 그 아침을 견뎠습니다. 그 돌은 지금도 남아 있습니다. 그 돌은 지금도 남아 있습니다.",
+          "tts_text": "그 가운데로 물이 흘렀습니다. 사람들은 이 물을 청계천이라 불렀습니다. 산과 물 사이에 성곽을 두르고, 그 안에 종묘와 사직을 세웠습니다. 나라의 중심이 그렇게 자리를 잡았습니다. 성벽을 쌓은 손은 누구였을까요. 기록에는 그 이름이 거의 남아 있지 않습니다. 다만 돌 하나하나가 그 아침을 견뎠습니다. 그 돌은 지금도 남아 있습니다.",
+          "pause_sec": 2.4,
+          "cuts": [
+            {
+              "id": "ch01_p03c1",
+              "image_prompt": "Workers laying heavy stones on a fortress wall at dusk, rope and wooden scaffold, long shadows",
+              "screen": {
+                "type": "narration"
+              },
+              "motion": "panRight"
+            },
+            {
+              "id": "ch01_p03c2",
+              "image_prompt": "A stone altar and a quiet shrine courtyard at night, one lantern, frost on the ground",
+              "screen": {
+                "type": "key_facts",
+                "title": "한양의 뼈대",
+                "facts": [
+                  "성곽 — 도시를 두른 돌",
+                  "종묘 — 왕조의 조상에게 올린 자리",
+                  "사직 — 땅과 곡식의 신에게 올린 자리"
+                ]
+              },
+              "motion": "zoomIn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch02",
+      "role": "chapter",
+      "title": "글자가 나오던 밤",
+      "arc": {
+        "crisis": "눈이 멀어가던 왕이 사 년을 숨겨 글자를 만든다",
+        "evidence": "1443년 창제, 1446년 반포, 스물여덟 자",
+        "turn": "글자는 백성의 말을 붙잡았다",
+        "hook": "백 년 뒤, 이 나라는 바다에서 목숨을 건 싸움을 한다"
+      },
+      "paragraphs": [
+        {
+          "id": "ch02_p01",
+          "screen": {
+            "type": "narration"
+          },
+          "display_text": "다음 장면은 오십 년쯤 뒤입니다. 세종이 왕위에 있던 시절입니다. 그 무렵 궁궐 한 칸에는 밤늦도록 등불이 꺼지지 않는 방이 있었습니다. 사료에는 그 방의 풍경이 자세히 남아 있지 않습니다. 다만 그 방에서 나온 결과는 오늘 우리의 아침까지 이어져 있습니다. 세종은 백성들이 글을 읽지 못하는 일을 오래 마음에 두었습니다. 그 방에는 늘 종이 냄새가 가득했습니다. 그 방에는 늘 종이 냄새가 가득했습니다.",
+          "tts_text": "다음 장면은 오십 년쯤 뒤입니다. 세종이 왕위에 있던 시절입니다. 그 무렵 궁궐 한 칸에는 밤늦도록 등불이 꺼지지 않는 방이 있었습니다. 사료에는 그 방의 풍경이 자세히 남아 있지 않습니다. 다만 그 방에서 나온 결과는 오늘 우리의 아침까지 이어져 있습니다. 세종은 백성들이 글을 읽지 못하는 일을 오래 마음에 두었습니다. 그 방에는 늘 종이 냄새가 가득했습니다.",
+          "pause_sec": 1.4,
+          "cuts": [
+            {
+              "id": "ch02_p01c1",
+              "image_prompt": "A dim palace room at midnight, a single oil lamp, paper screen glowing faintly, an empty cushion",
+              "screen": {
+                "type": "narration"
+              },
+              "motion": "zoomIn"
+            },
+            {
+              "id": "ch02_p01c2",
+              "image_prompt": "A scholar's hand holding a brush over handmade paper, inkstone, warm candlelight, shallow depth of field",
+              "screen": {
+                "type": "narration"
+              },
+              "motion": "closeup"
+            }
+          ]
+        },
+        {
+          "id": "ch02_p02",
+          "screen": {
+            "type": "narration"
+          },
+          "display_text": "말은 있는데, 그 말을 적을 글자가 없었기 때문입니다. 한자를 배우려면 오랜 시간이 필요했습니다. 그래서 그는 스물여덟 글자를 만들었습니다. 자음 열일곱, 모음 열하나입니다. 오늘 우리가 쓰는 한글의 뼈대가 그때 놓였습니다. 그 글자는 하루아침에 반포되지 않았습니다. 사 년 동안 다듬어졌습니다. 그는 그 글자를 백성의 말에 맞추었습니다. 그는 그 글자를 백성의 말에 맞추었습니다.",
+          "tts_text": "말은 있는데, 그 말을 적을 글자가 없었기 때문입니다. 한자를 배우려면 오랜 시간이 필요했습니다. 그래서 그는 스물여덟 글자를 만들었습니다. 자음 열일곱, 모음 열하나입니다. 오늘 우리가 쓰는 한글의 뼈대가 그때 놓였습니다. 그 글자는 하루아침에 반포되지 않았습니다. 사 년 동안 다듬어졌습니다. 그는 그 글자를 백성의 말에 맞추었습니다.",
+          "pause_sec": 1.4,
+          "cuts": [
+            {
+              "id": "ch02_p02c1",
+              "image_prompt": "Close view of a brush drawing simple geometric shapes on paper, wet ink, candle glow",
+              "screen": {
+                "type": "narration"
+              },
+              "motion": "closeup"
+            },
+            {
+              "id": "ch02_p02c2",
+              "image_prompt": "A stack of old books and bamboo slips beside a lamp, deep shadow, quiet desk",
+              "screen": {
+                "type": "key_facts",
+                "title": "스물여덟 글자",
+                "facts": [
+                  "1443년 — 글자를 짓다",
+                  "1446년 — 세상에 내놓다",
+                  "자음 열일곱 · 모음 열하나"
+                ]
+              },
+              "motion": "zoomOut"
+            }
+          ]
+        },
+        {
+          "id": "ch02_p03",
+          "screen": {
+            "type": "narration"
+          },
+          "display_text": "1446년 가을, 훈민정음이 세상에 나왔습니다. 서문은 이렇게 시작합니다. 우리나라의 말이 중국과 달라, 한자와는 서로 통하지 않는다고 적었습니다. 그래서 백성이 하고 싶은 말을 다 적지 못한다고 했습니다. 그 문장을 읽고 있으면, 밤에 등불을 밝혀 두고 누군가의 말을 받아 적던 사람이 떠오릅니다. 글자는 그렇게 사람의 목소리를 붙잡았습니다.",
+          "tts_text": "천사백사십육 년 가을, 훈민정음이 세상에 나왔습니다. 서문은 이렇게 시작합니다. 우리나라의 말이 중국과 달라, 한자와는 서로 통하지 않는다고 적었습니다. 그래서 백성이 하고 싶은 말을 다 적지 못한다고 했습니다. 그 문장을 읽고 있으면, 밤에 등불을 밝혀 두고 누군가의 말을 받아 적던 사람이 떠오릅니다. 글자는 그렇게 사람의 목소리를 붙잡았습니다.",
+          "pause_sec": 2.4,
+          "cuts": [
+            {
+              "id": "ch02_p03c1",
+              "image_prompt": "An old book page and a wooden printing block on a dark desk, one lamp, dust floating in the light",
+              "screen": {
+                "type": "evidence_card",
+                "label": "1446",
+                "original": "國之語音 異乎中國 與文字不相流通",
+                "translation": "우리나라의 말이 중국과 달라, 한자와는 서로 통하지 않는다.",
+                "attribution": "훈민정음 해례본 서문, 한글 번역"
+              },
+              "caption": "훈민정음 서문",
+              "motion": "zoomIn"
+            },
+            {
+              "id": "ch02_p03c2",
+              "image_prompt": "An open book closing slowly beside a guttering candle, warm ember glow, dark room",
+              "screen": {
+                "type": "narration"
+              },
+              "motion": "panLeft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch03",
+      "role": "chapter",
+      "title": "바다가 방향을 바꾼 밤",
+      "arc": {
+        "crisis": "1592년, 스무 날 만에 서울이 넘어간다",
+        "evidence": "한산도·명량·노량, 세 번의 좁은 물길",
+        "turn": "판단이 배의 수보다 많은 것을 갈랐다",
+        "hook": "그리고 다시 백 년 뒤, 책을 펴는 젊은 왕이 온다"
+      },
+      "paragraphs": [
+        {
+          "id": "ch03_p01",
+          "screen": {
+            "type": "narration"
+          },
+          "display_text": "세 번째 장면은 백 년이 더 지난 뒤입니다. 1592년 여름, 남쪽 바다에 낯선 배들이 나타났습니다. 부산 앞바다에서 시작된 전쟁은 스무 날 남짓 만에 서울에 닿았습니다. 왕은 도성을 떠났습니다. 그해 여름의 기록에는 비와 피난민, 그리고 타는 궁궐의 연기가 함께 남아 있습니다. 사람들은 강을 건너 북쪽으로 걸었습니다.",
+          "tts_text": "세 번째 장면은 백 년이 더 지난 뒤입니다. 천오백구십이 년 여름, 남쪽 바다에 낯선 배들이 나타났습니다. 부산 앞바다에서 시작된 전쟁은 스무 날 남짓 만에 서울에 닿았습니다. 왕은 도성을 떠났습니다. 그해 여름의 기록에는 비와 피난민, 그리고 타는 궁궐의 연기가 함께 남아 있습니다. 사람들은 강을 건너 북쪽으로 걸었습니다.",
+          "pause_sec": 1.4,
+          "cuts": [
+            {
+              "id": "ch03_p01c1",
+              "image_prompt": "A line of distant war ships on a dark summer sea at night, sails barely visible, rain clouds",
+              "screen": {
+                "type": "narration"
+              },
+              "caption": "1592년 여름, 남쪽 바다",
+              "motion": "panRight"
+            },
+            {
+              "id": "ch03_p01c2",
+              "image_prompt": "Refugees with bundles crossing a wide river in rain at dusk, distant burning rooftops, grey mist",
+              "screen": {
+                "type": "narration"
+              },
+              "motion": "zoomOut"
+            }
+          ]
+        },
+        {
+          "id": "ch03_p02",
+          "screen": {
+            "type": "narration"
+          },
+          "display_text": "전쟁은 바다에서 한 번씩 방향을 바꿨습니다. 1592년 한산도 앞바다에서 이순신의 함대가 학익진을 펼쳤습니다. 1597년에는 명량에서 열세의 배로 물길을 막았습니다. 1598년 노량의 바다는 전쟁의 마지막 바다가 되었습니다. 세 번의 바다는 모두 좁은 물길이었습니다. 넓은 바다보다 좁은 길이 더 많은 것을 가른 셈입니다.",
+          "tts_text": "전쟁은 바다에서 한 번씩 방향을 바꿨습니다. 천오백구십이 년 한산도 앞바다에서 이순신의 함대가 학익진을 펼쳤습니다. 천오백구십칠 년에는 명량에서 열세의 배로 물길을 막았습니다. 천오백구십팔 년 노량의 바다는 전쟁의 마지막 바다가 되었습니다. 세 번의 바다는 모두 좁은 물길이었습니다. 넓은 바다보다 좁은 길이 더 많은 것을 가른 셈입니다.",
+          "pause_sec": 1.4,
+          "cuts": [
+            {
+              "id": "ch03_p02c1",
+              "image_prompt": "A narrow strait between dark islands seen from above, moonlight on the water, a few small boats",
+              "screen": {
+                "type": "map_inset",
+                "title": "세 번의 바다",
+                "regions": [
+                  {
+                    "name": "한산도",
+                    "note": "1592",
+                    "x": 34,
+                    "y": 40
+                  },
+                  {
+                    "name": "명량",
+                    "note": "1597",
+                    "x": 53,
+                    "y": 30
+                  },
+                  {
+                    "name": "노량",
+                    "note": "1598",
+                    "x": 70,
+                    "y": 44
+                  }
+                ],
+                "caption": "위치 관계를 단순화한 도식입니다"
+              },
+              "motion": "panLeft"
+            },
+            {
+              "id": "ch03_p02c2",
+              "image_prompt": "Oars resting in still black water, a path of moonlight on the surface, edge of a wooden boat",
+              "screen": {
+                "type": "narration"
+              },
+              "motion": "zoomIn"
+            }
+          ]
+        },
+        {
+          "id": "ch03_p03",
+          "screen": {
+            "type": "narration"
+          },
+          "display_text": "이순신은 전쟁이 나기 전까지 크게 이름난 사람이 아니었습니다. 여러 번 직책을 옮겼고, 한때는 백의종군을 했습니다. 그런 사람이 바다에서 판단을 거듭했습니다. 그는 싸우기 전에 물길과 조수, 배의 속도를 먼저 살폈습니다. 그래서 적은 배로도 길을 만들 수 있었습니다. 용기는 소리치지 않는다고, 그 바다가 말해 주는 것 같습니다.",
+          "tts_text": "이순신은 전쟁이 나기 전까지 크게 이름난 사람이 아니었습니다. 여러 번 직책을 옮겼고, 한때는 백의종군을 했습니다. 그런 사람이 바다에서 판단을 거듭했습니다. 그는 싸우기 전에 물길과 조수, 배의 속도를 먼저 살폈습니다. 그래서 적은 배로도 길을 만들 수 있었습니다. 용기는 소리치지 않는다고, 그 바다가 말해 주는 것 같습니다.",
+          "pause_sec": 2.4,
+          "cuts": [
+            {
+              "id": "ch03_p03c1",
+              "image_prompt": "A commander in dark armour standing alone on a ship deck at night, back turned, lantern light",
+              "screen": {
+                "type": "narration"
+              },
+              "motion": "closeup"
+            },
+            {
+              "id": "ch03_p03c2",
+              "image_prompt": "A moonlit strait with many small ships in loose formation, long reflections, calm water",
+              "screen": {
+                "type": "narration"
+              },
+              "motion": "panRight"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch04",
+      "role": "chapter",
+      "title": "성을 쌓은 왕의 새벽",
+      "arc": {
+        "crisis": "스물넷의 왕이 할아버지의 시대를 이어받는다",
+        "evidence": "1776년 규장각, 1794~1796년 수원 화성",
+        "turn": "성은 요새가 아니라 사람이 모일 도시를 그리는 일이었다",
+        "hook": "그가 남긴 기록이 오늘 밤의 마지막 장면으로 이어진다"
+      },
+      "paragraphs": [
+        {
+          "id": "ch04_p01",
+          "screen": {
+            "type": "narration"
+          },
+          "display_text": "마지막 장면은 다시 백 년쯤 뒤입니다. 1776년, 스물넷 살의 왕이 즉위했습니다. 정조입니다. 그가 즉위하던 해에 규장각이 세워졌습니다. 젊은 왕은 책을 가까이 두었고, 사람을 골라 글을 읽게 했습니다. 궁궐의 새벽은 늘 종이 넘기는 소리로 시작되었습니다. 그 방에서는 밤이 깊어도 이야기가 이어졌습니다.",
+          "tts_text": "마지막 장면은 다시 백 년쯤 뒤입니다. 천칠백칠십육 년, 스물넷 살의 왕이 즉위했습니다. 정조입니다. 그가 즉위하던 해에 규장각이 세워졌습니다. 젊은 왕은 책을 가까이 두었고, 사람을 골라 글을 읽게 했습니다. 궁궐의 새벽은 늘 종이 넘기는 소리로 시작되었습니다. 그 방에서는 밤이 깊어도 이야기가 이어졌습니다.",
+          "pause_sec": 1.4,
+          "cuts": [
+            {
+              "id": "ch04_p01c1",
+              "image_prompt": "A young king at a low desk stacked with books before dawn, one candle, plain robes, seen from behind",
+              "screen": {
+                "type": "narration"
+              },
+              "caption": "1776년, 스물넷의 왕",
+              "motion": "zoomIn"
+            },
+            {
+              "id": "ch04_p01c2",
+              "image_prompt": "Tall shelves of bound books in a quiet royal library, a ladder, pale morning light through paper windows",
+              "screen": {
+                "type": "narration"
+              },
+              "motion": "panLeft"
+            }
+          ]
+        },
+        {
+          "id": "ch04_p02",
+          "screen": {
+            "type": "narration"
+          },
+          "display_text": "정조는 수원에 성을 쌓았습니다. 1794년에 시작해서 1796년에 마쳤습니다. 돌과 벽돌을 함께 쓴 성이었고, 거중기라는 새 도구가 무거운 돌을 옮겼습니다. 성 안에는 시장이 있었고, 성 밖에는 논이 있었습니다. 왕이 성을 쌓은 이유는 군사만이 아니었습니다. 사람이 모여 살 수 있는 도시를 그리고 있었습니다.",
+          "tts_text": "정조는 수원에 성을 쌓았습니다. 천칠백구십사 년에 시작해서 천칠백구십육 년에 마쳤습니다. 돌과 벽돌을 함께 쓴 성이었고, 거중기라는 새 도구가 무거운 돌을 옮겼습니다. 성 안에는 시장이 있었고, 성 밖에는 논이 있었습니다. 왕이 성을 쌓은 이유는 군사만이 아니었습니다. 사람이 모여 살 수 있는 도시를 그리고 있었습니다.",
+          "pause_sec": 1.4,
+          "cuts": [
+            {
+              "id": "ch04_p02c1",
+              "image_prompt": "A fortress under construction with a wooden crane lifting a stone block, small workers below, evening light",
+              "screen": {
+                "type": "narration"
+              },
+              "motion": "zoomOut"
+            },
+            {
+              "id": "ch04_p02c2",
+              "image_prompt": "Bricks and cut stones stacked beside a half-built wall, tools on the ground, dusk",
+              "screen": {
+                "type": "timeline_inset",
+                "title": "화성, 세 해",
+                "nodes": [
+                  {
+                    "when": "1794",
+                    "label": "착공"
+                  },
+                  {
+                    "when": "1796",
+                    "label": "완공"
+                  },
+                  {
+                    "when": "1800",
+                    "label": "정조 서거"
+                  }
+                ]
+              },
+              "motion": "zoomIn"
+            }
+          ]
+        },
+        {
+          "id": "ch04_p03",
+          "screen": {
+            "type": "narration"
+          },
+          "display_text": "정조는 1800년에 세상을 떠났습니다. 마흔아홉 살이었습니다. 그가 남긴 것은 세 가지로 정리할 수 있습니다. 젊은 학자들이 모여 책을 읽던 규장각, 계획해서 지은 도시 화성, 그리고 오늘까지 남은 기록입니다. 조선왕조실록은 천팔백구십삼 권, 팔백팔십팔 책입니다. 이 기록이 남아 있어서 우리는 오늘 밤 이 이야기를 할 수 있습니다.",
+          "tts_text": "정조는 천팔백 년에 세상을 떠났습니다. 마흔아홉 살이었습니다. 그가 남긴 것은 세 가지로 정리할 수 있습니다. 젊은 학자들이 모여 책을 읽던 규장각, 계획해서 지은 도시 화성, 그리고 오늘까지 남은 기록입니다. 조선왕조실록은 천팔백구십삼 권, 팔백팔십팔 책입니다. 이 기록이 남아 있어서 우리는 오늘 밤 이 이야기를 할 수 있습니다.",
+          "pause_sec": 2.4,
+          "cuts": [
+            {
+              "id": "ch04_p03c1",
+              "image_prompt": "A long row of bound royal records on shelves, warm lamp light, dust in the air",
+              "screen": {
+                "type": "key_facts",
+                "title": "정조가 남긴 세 가지",
+                "facts": [
+                  "규장각 — 젊은 학자들의 방",
+                  "수원 화성 — 계획해서 지은 도시",
+                  "조선왕조실록 — 오늘까지 남은 기록"
+                ]
+              },
+              "motion": "panRight"
+            },
+            {
+              "id": "ch04_p03c2",
+              "image_prompt": "An empty room with a last ember in a brazier, a folded blanket, deep blue darkness",
+              "screen": {
+                "type": "narration"
+              },
+              "motion": "zoomOut"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch05",
+      "role": "outro",
+      "title": "오늘 밤의 마지막 등불",
+      "arc": {
+        "crisis": "",
+        "evidence": "",
+        "turn": "네 장면을 이름 없는 손들로 회수한다",
+        "hook": ""
+      },
+      "paragraphs": [
+        {
+          "id": "ch05_p01",
+          "screen": {
+            "type": "closing_reflection",
+            "quote": "네 개의 아침",
+            "sub": "조선 27대 · 518년"
+          },
+          "display_text": "오늘 밤 우리는 네 개의 아침을 지나왔습니다. 새 나라를 연 장수, 글자를 만든 왕, 바다를 지킨 장군, 성을 쌓은 왕이 있었습니다.",
+          "tts_text": "오늘 밤 우리는 네 개의 아침을 지나왔습니다. 새 나라를 연 장수, 글자를 만든 왕, 바다를 지킨 장군, 성을 쌓은 왕이 있었습니다.",
+          "pause_sec": 1.6,
+          "cuts": [
+            {
+              "id": "ch05_p01c1",
+              "image_prompt": "Many hands in dim light, weaving, turning pages, holding an oar, abstract and warm",
+              "screen": {
+                "type": "closing_reflection",
+                "quote": "네 개의 아침",
+                "sub": "조선 27대 · 518년"
+              },
+              "motion": "panLeft"
+            }
+          ]
+        },
+        {
+          "id": "ch05_p02",
+          "screen": {
+            "type": "closing_reflection",
+            "quote": "역사는 그 손들의 시간이기도 합니다",
+            "sub": "이름 없는 손들"
+          },
+          "display_text": "그런데 그 아침들에는 이름 없는 사람들도 함께 있었습니다. 성벽을 쌓은 손, 종이를 넘긴 손, 배를 젓던 손입니다. 역사는 그 손들의 시간이기도 합니다.",
+          "tts_text": "그런데 그 아침들에는 이름 없는 사람들도 함께 있었습니다. 성벽을 쌓은 손, 종이를 넘긴 손, 배를 젓던 손입니다. 역사는 그 손들의 시간이기도 합니다.",
+          "pause_sec": 2.0,
+          "cuts": [
+            {
+              "id": "ch05_p02c1",
+              "image_prompt": "A worn hand resting on a stone block beside a paper page, candle light, shallow depth",
+              "screen": {
+                "type": "closing_reflection",
+                "quote": "역사는 그 손들의 시간이기도 합니다",
+                "sub": "이름 없는 손들"
+              },
+              "motion": "closeup"
+            }
+          ]
+        },
+        {
+          "id": "ch05_p03",
+          "screen": {
+            "type": "closing_reflection",
+            "quote": "오늘 밤의 이야기는 여기서 접어 둡니다",
+            "sub": "편안한 밤 되시기를"
+          },
+          "display_text": "이야기는 여기서 접어 두겠습니다. 오늘 밤 들은 장면이 하나쯤 남는다면, 그것으로 충분합니다.",
+          "tts_text": "이야기는 여기서 접어 두겠습니다. 오늘 밤 들은 장면이 하나쯤 남는다면, 그것으로 충분합니다.",
+          "pause_sec": 2.4,
+          "cuts": [
+            {
+              "id": "ch05_p03c1",
+              "image_prompt": "A single lamp being turned down in a dark room, bed cover, first hint of dawn at the window",
+              "screen": {
+                "type": "closing_reflection",
+                "quote": "오늘 밤의 이야기는 여기서 접어 둡니다",
+                "sub": "편안한 밤 되시기를"
+              },
+              "motion": "zoomOut"
+            }
+          ]
+        },
+        {
+          "id": "ch05_p04",
+          "screen": {
+            "type": "closing_reflection",
+            "quote": "불을 끄고, 편안한 밤 되시기를",
+            "sub": "인공지능 음성으로 제작했습니다"
+          },
+          "display_text": "이 영상은 사료를 바탕으로 정리한 낭독이며, 등장하는 해석은 해설자의 관점입니다. 낭독은 인공지능 음성으로 제작했습니다. 편안한 밤 되시기를 바랍니다.",
+          "tts_text": "이 영상은 사료를 바탕으로 정리한 낭독이며, 등장하는 해석은 해설자의 관점입니다. 낭독은 인공지능 음성으로 제작했습니다. 편안한 밤 되시기를 바랍니다.",
+          "pause_sec": 3.2,
+          "cuts": [
+            {
+              "id": "ch05_p04c1",
+              "image_prompt": "Deep blue darkness, a folded blanket and a cold brazier, the room almost dark",
+              "screen": {
+                "type": "closing_reflection",
+                "quote": "불을 끄고, 편안한 밤 되시기를",
+                "sub": "인공지능 음성으로 제작했습니다"
+              },
+              "motion": "zoomIn"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "key_numbers": [
+    {
+      "label": "조선 건국",
+      "value": "1392년",
+      "as_of": "1392-07",
+      "source_ref": "s1"
+    },
+    {
+      "label": "훈민정음 반포",
+      "value": "1446년",
+      "as_of": "1446-09",
+      "source_ref": "s3"
+    },
+    {
+      "label": "임진왜란 개전",
+      "value": "1592년",
+      "as_of": "1592-04",
+      "source_ref": "s4"
+    },
+    {
+      "label": "정조 즉위",
+      "value": "1776년",
+      "as_of": "1776-03",
+      "source_ref": "s5"
+    },
+    {
+      "label": "조선왕조실록",
+      "value": "1,893권 888책",
+      "as_of": "2026-12-05",
+      "source_ref": "s7"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "claim": "조선 건국 1392년, 태조 이성계 즉위",
+      "value": "1392년",
+      "as_of": "1392-07",
+      "publisher": "한국민족문화대백과사전",
+      "ref": "「조선」 항목",
+      "checked_at": "2026-12-05",
+      "type": "chronicle"
+    },
+    {
+      "id": "s2",
+      "claim": "한양 천도 1394년, 경복궁 창건 1395년",
+      "value": "1394년 / 1395년",
+      "as_of": "1395-09",
+      "publisher": "한국민족문화대백과사전",
+      "ref": "「한양」·「경복궁」 항목",
+      "checked_at": "2026-12-05",
+      "type": "chronicle"
+    },
+    {
+      "id": "s3",
+      "claim": "훈민정음 창제 1443년, 반포 1446년, 자음 17자·모음 11자",
+      "value": "1443~1446년",
+      "as_of": "1446-09",
+      "publisher": "국사편찬위원회",
+      "ref": "『세종실록』 및 훈민정음 해례본",
+      "checked_at": "2026-12-05",
+      "type": "chronicle"
+    },
+    {
+      "id": "s4",
+      "claim": "임진왜란 1592~1598년, 부산 상륙 후 약 20일 만에 한성 함락",
+      "value": "1592~1598년",
+      "as_of": "1598-11",
+      "publisher": "한국민족문화대백과사전",
+      "ref": "「임진왜란」 항목",
+      "checked_at": "2026-12-05",
+      "type": "chronicle"
+    },
+    {
+      "id": "s5",
+      "claim": "정조 즉위 1776년, 규장각 설치 1776년, 사망 1800년(향년 49세)",
+      "value": "1776~1800년",
+      "as_of": "1800-06",
+      "publisher": "한국민족문화대백과사전",
+      "ref": "「정조」 항목",
+      "checked_at": "2026-12-05",
+      "type": "chronicle"
+    },
+    {
+      "id": "s6",
+      "claim": "수원 화성 축조 1794~1796년, 거중기 사용, 1997년 유네스코 세계유산 등재",
+      "value": "1794~1796년",
+      "as_of": "1796-09",
+      "publisher": "국가유산청",
+      "ref": "「수원 화성」 항목",
+      "checked_at": "2026-12-05",
+      "type": "chronicle"
+    },
+    {
+      "id": "s7",
+      "claim": "조선왕조실록 1,893권 888책, 1997년 유네스코 기록유산 등재",
+      "value": "1,893권 888책",
+      "as_of": "2026-12-05",
+      "publisher": "국사편찬위원회 조선왕조실록",
+      "ref": "실록 해제·규모 안내",
+      "checked_at": "2026-12-05",
+      "type": "fact"
+    },
+    {
+      "id": "s8",
+      "claim": "세종의 눈병과 청주 행차, 훈민정음 창제를 둘러싼 갈등의 서사적 재구성",
+      "value": "1444년",
+      "as_of": "1444-04",
+      "publisher": "『세종실록』 관련 기사",
+      "ref": "1444년 최만리 등 상소 및 청주 온천 행차 기록",
+      "basis": "『세종실록』 해당 연도 기사와 훈민정음 해례본 서문을 바탕으로 장면을 재구성한 해석",
+      "checked_at": "2026-12-05",
+      "type": "interpretation"
+    }
+  ],
+  "disclaimer": "이 영상은 사료를 바탕으로 정리한 역사 낭독이며, 등장하는 해석은 해설자의 관점입니다. 낭독은 인공지능 음성으로 제작했습니다. 수면과 휴식을 돕기 위한 콘텐츠이며, 학술적 인용은 원 사료를 확인하시기 바랍니다."
+}
